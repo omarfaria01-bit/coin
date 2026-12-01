@@ -1,5 +1,5 @@
-last_tick: 2026-11-30 tick 275 (same state as tick 274: no new kiwi comment in #1 since 2026-11-19 13:06Z; only open PR #350 HELD (rule 3), no updates; no owner:grok issues. Nothing mergeable. Blocked on kiwi: coin CA, fee bot #310, #350 OK, #348 choices.)
-prev_last_tick: 2026-11-30 tick 274 (same state as tick 273)
+last_tick: 2026-12-01 tick 276 (same state as tick 275: #1 last updated 2026-11-19 13:06Z, no new kiwi comment; only open PR #350 HELD (rule 3), no updates; no owner:grok issues. Nothing mergeable. Blocked on kiwi: coin CA, fee bot #310, #350 OK, #348 choices.)
+prev_last_tick: 2026-11-30 tick 275 (same state)
 prev_last_tick: 2026-11-29 tick 273 (same state as tick 272: no new kiwi comment in #1 since 2026-11-19 13:06Z; only open PR #350 HELD (rule 3), no updates; no owner:grok issues. Nothing mergeable. Blocked on kiwi: coin CA, fee bot #310, #350 OK, #348 choices.)
 prev_last_tick: 2026-11-29 tick 272 (same state as tick 271: no new kiwi comment in #1 since 2026-11-19 13:06Z; only open PR #350 HELD (rule 3), no updates; no owner:grok issues. Nothing mergeable. Blocked on kiwi: coin CA, fee bot #310, #350 OK, #348 choices.)
 prev_last_tick: 2026-11-28 tick 271 (same state as tick 270: no new kiwi comment in #1 since 2026-11-19 13:06Z; only open PR #350 HELD (rule 3), no updates; no owner:grok issues. Nothing mergeable. Blocked on kiwi: coin CA, fee bot #310, #350 OK, #348 choices.)
